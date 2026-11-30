@@ -9857,3 +9857,54 @@ intubation trachéale,intubation trachéale,,,tracheal intubation
 patient toujours hospitalisé au moment de la visite,patient toujours hospitalisé au moment de la visite,,,patient still hospitalized at the time of the visit
 "sortie d'hôpital le 03/04/2026, visite effectuée par appel","sortie d'hôpital le 03/04/2026, visite effectuée par appel",,,"hospital discharge on 03/04/2026, visit conducted via call"
 Patient toujours hospitalisé,Patient toujours hospitalisé,,,Patient still hospitalized
+"Date de la visite  
+Visit date","Date de la visite  
+Visit date",,,Visit date
+"N° d'EI
+AE #","N° d'EI
+AE #",,,AE #
+"ÉVÉNEMENT
+Event","ÉVÉNEMENT
+Event",,,Event
+"DATE D'APPARITION
+JJ/MMM/AAAA
+Date of Onset","DATE D'APPARITION
+JJ/MMM/AAAA
+Date of Onset",,,Date of Onset
+"INTENSITÉ
+Intensity ","INTENSITÉ
+Intensity ",,,Intensity 
+"TRAITEMENT
+Treatment","TRAITEMENT
+Treatment",,,Treatment
+"DESCRIPTION DU TRAITEMENT
+Treatment description","DESCRIPTION DU TRAITEMENT
+Treatment description",,,Treatment description
+"MESURE PRISE
+Action taken","MESURE PRISE
+Action taken",,,Action taken
+"RÉSULTAT
+Outcome","RÉSULTAT
+Outcome",,,Outcome
+"DATE DE FIN JJ/MMM/AAAA
+End Date","DATE DE FIN JJ/MMM/AAAA
+End Date",,,End Date
+Unknown.1,Unknown.1,,,Unknown.1
+"CAUSALITÉ
+Causality","CAUSALITÉ
+Causality",,,Causality
+"PRÉCISER
+Other specify","PRÉCISER
+Other specify",,,Other specify
+"RELATION AVEC L'ÉTUDE
+Relationship to study","RELATION AVEC L'ÉTUDE
+Relationship to study",,,Relationship to study
+"*EIG ?
+*SAE?","*EIG ?
+*SAE?",,,*SAE?
+"<p style=""text-align: center;""><span style=""font-size: medium; color: #ff0000;""><strong>
+* SI OUI POUR EIG, REMPLIR LE FORMULAIRE DES EIG SELON LE PROTOCOLE 
+*  IF SAE YES, COMPLETE SAE FORM </strong></span></p>","<p style=""text-align: center;""><span style=""font-size: medium; color: #ff0000;""><strong>
+* SI OUI POUR EIG, REMPLIR LE FORMULAIRE DES EIG SELON LE PROTOCOLE 
+*  IF SAE YES, COMPLETE SAE FORM </strong></span></p>",,,"*  IF SAE YES, COMPLETE SAE FORM"
+adverse events Complete,adverse events Complete,,,adverse events Complete
